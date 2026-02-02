@@ -1,0 +1,6 @@
+Please enter a value: 600
+Your value is invalid
+Please enter a value: -200
+Your value is invalid
+Please enter a value: 32
+The value chosen by the user is 32

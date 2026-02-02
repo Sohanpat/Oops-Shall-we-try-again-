@@ -1,0 +1,111 @@
+=== Input Validator Testing Program ===
+
+TEST 1: Enter a number between 1 and 100
+Try entering: 500, -100, then 45
+------------------------------------------
+Please enter a value: 500
+Your value is invalid
+Please enter a value: -100
+Your value is invalid
+Please enter a value: 45
+The value chosen by the user is 45
+
+TEST 2: Menu Choice Validation
+Try entering: abc, 0, 5, then 2
+------------------------------------------
+Main Menu:
+1. Start Game
+2. Load Game
+3. Settings
+4. Exit
+Enter your choice (1-4): abc
+Invalid choice. Please select a number between 1 and 4.
+Enter your choice (1-4): 0
+Invalid choice. Please select a number between 1 and 4.
+Enter your choice (1-4): 5
+Invalid choice. Please select a number between 1 and 4.
+Enter your choice (1-4): 2
+You selected option 2
+
+TEST 3: Percentage Validation (0-100)
+Try entering: 150, -10, then 75
+------------------------------------------
+Enter your score as a percentage: 150
+Invalid percentage. Please enter a value between 0 and 100.
+Enter your score as a percentage: -10
+Invalid percentage. Please enter a value between 0 and 100.
+Enter your score as a percentage: 75
+You scored 75%
+
+TEST 4: Non-negative Integer (Time in seconds)
+Try entering: -5, abc, then 120
+------------------------------------------
+Enter time in seconds: -5
+Invalid input. Please enter a non-negative integer (0 or greater).
+Enter time in seconds: abc
+Invalid input. Please enter a non-negative integer (0 or greater).
+Enter time in seconds: 120
+Time set to 120 seconds
+
+TEST 5: Positive Integer (Age)
+Try entering: 0, -1, then 25
+------------------------------------------
+Enter your age: 0
+Invalid input. Please enter a positive integer (greater than 0).
+Enter your age: -1
+Invalid input. Please enter a positive integer (greater than 0).
+Enter your age: 25
+Your age is 25
+
+TEST 6: Custom Range (Temperature -50 to 150°F)
+Try entering: 200, -100, then 72
+------------------------------------------
+Enter temperature in Fahrenheit: 200
+Temperature must be between -50 and 150 degrees.
+Enter temperature in Fahrenheit: -100
+Temperature must be between -50 and 150 degrees.
+Enter temperature in Fahrenheit: 72
+Temperature is 72°F
+
+TEST 7: Small Range (Rating 1-5 stars)
+Try entering: 10, 0, then 4
+------------------------------------------
+Rate our service (1-5 stars): 10
+Please enter a rating between 1 and 5.
+Rate our service (1-5 stars): 0
+Please enter a rating between 1 and 5.
+Rate our service (1-5 stars): 4
+Thank you for your 4-star rating!
+
+TEST 8: Negative Range (-100 to -1)
+Try entering: 0, -200, then -50
+------------------------------------------
+Enter a negative number between -100 and -1: 0
+Value must be between -100 and -1.
+Enter a negative number between -100 and -1: -200
+Value must be between -100 and -1.
+Enter a negative number between -100 and -1: -50
+You entered: -50
+
+TEST 9: Single Valid Value (only 42 is valid)
+Try entering: 41, 43, then 42
+------------------------------------------
+What is the answer to life, universe, and everything? 41
+Wrong! Try again.
+What is the answer to life, universe, and everything? 43
+Wrong! Try again.
+What is the answer to life, universe, and everything? 42
+Correct! The answer is 42
+
+TEST 10: Simulating Correlation Coefficient (-100 to 100)
+Note: In reality this would be -1.0 to 1.0, but using integers
+Try entering: 150, -150, then 85
+------------------------------------------
+Enter correlation value (scaled to -100 to 100): 150
+Correlation must be between -100 and 100.
+Enter correlation value (scaled to -100 to 100): -150
+Correlation must be between -100 and 100.
+Enter correlation value (scaled to -100 to 100): 85
+Correlation value: 85
+
+=== All Tests Complete ===
